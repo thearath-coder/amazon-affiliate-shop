@@ -2,7 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c4502a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="images/icon-192.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Hearth&amp;Haul">
   <title>Hearth &amp; Haul — Curated Picks on Amazon</title>
   <meta name="description" content="Hand-picked tech, home, kitchen and fitness finds. Browse the shop and buy securely on Amazon.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +25,7 @@
   <header class="site-header">
     <a class="brand" href="#top" id="brand-link"></a>
     <p class="disclosure-mini">As an Amazon Associate we earn from qualifying purchases.</p>
+    <button class="btn btn-install" id="install-btn" type="button" hidden>Install app</button>
   </header>
 
   <main id="top">
@@ -82,5 +90,10 @@
   <script src="config.js"></script>
   <script src="products.js"></script>
   <script src="app.js"></script>
+  <div class="ios-hint" id="ios-hint" hidden>
+    To install: tap <strong>Share</strong> <span aria-hidden="true">⬆︎</span> then <strong>Add to Home Screen</strong>.
+    <button type="button" id="ios-close" aria-label="Dismiss">✕</button>
+  </div>
+  <script src="pwa.js"></script>
 </body>
 </html>
