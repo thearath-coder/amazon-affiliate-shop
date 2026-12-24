@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearth &amp; Haul — Curated Picks on Amazon</title>
+  <meta name="description" content="Hand-picked tech, home, kitchen and fitness finds. Browse the shop and buy securely on Amazon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="setup-banner" class="setup-banner" hidden>
+    Demo mode: add your Amazon Associates tag in <code>config.js</code> so referral links earn you commission.
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" id="brand-link"></a>
+    <p class="disclosure-mini">As an Amazon Associate we earn from qualifying purchases.</p>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">The curated shop</p>
+        <h1 id="hero-title">Good things, <em>carefully chosen.</em></h1>
+        <p class="lede" id="hero-tagline"></p>
+        <a class="btn btn-primary" href="#shop" id="hero-cta">Browse the picks</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="images/home.jpg" alt="" class="art-a">
+        <img src="images/kitchen.jpg" alt="" class="art-b">
+      </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="shop-head">
+        <h2 id="shop-title">The Shop</h2>
+        <div class="controls">
+          <label class="search" for="search">
+            <span class="sr-only">Search products</span>
+            <input id="search" type="search" placeholder="Search products…" autocomplete="off">
+          </label>
+          <label class="sort" for="sort">
+            <span class="sr-only">Sort</span>
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="az">Name A–Z</option>
+              <option value="za">Name Z–A</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="Categories"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No products match your search. Try something else.</p>
+    </section>
+
+    <section class="how">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Browse</strong> our hand-picked favourites.</li>
+        <li><strong>Tap</strong> “View on Amazon” to see live price and reviews.</li>
+        <li><strong>Buy</strong> securely at Amazon — at no extra cost to you.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong id="footer-name"></strong></p>
+    <p class="disclosure">
+      <strong>Affiliate disclosure:</strong> As an Amazon Associate we earn from qualifying purchases.
+      When you click links on this site and buy on Amazon, we may receive a small commission at no additional cost to you.
+      Prices, availability and reviews are shown on Amazon at the time you visit.
+    </p>
+    <p class="fine">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
